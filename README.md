@@ -461,4 +461,12 @@ B.Tech student focused on **Cloud Computing, DevOps, Java, and Software Engineer
 |  |
 | ------- |
 | [0707-design-linked-list](https://github.com/darshsoam07/DSA-in-Java-/tree/master/0707-design-linked-list) |
+## Union-Find
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/darshsoam07/DSA-in-Java-/tree/master/2076-process-restricted-friend-requests) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/darshsoam07/DSA-in-Java-/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
