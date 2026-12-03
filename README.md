@@ -468,5 +468,22 @@ B.Tech student focused on **Cloud Computing, DevOps, Java, and Software Engineer
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/darshsoam07/DSA-in-Java-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/darshsoam07/DSA-in-Java-/tree/master/2076-process-restricted-friend-requests) |
+## Depth-First Search
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/darshsoam07/DSA-in-Java-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/darshsoam07/DSA-in-Java-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/darshsoam07/DSA-in-Java-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/darshsoam07/DSA-in-Java-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
