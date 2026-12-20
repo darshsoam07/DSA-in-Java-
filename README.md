@@ -39,10 +39,10 @@ This repository is intended to serve as both a **learning record** and a **long-
 
 | Difficulty | Solved |
 | :--------: | :----: |
-|   🟢 Easy  |    18  |
-|  🟡 Medium |    13  |
-|   🔴 Hard  |    4   |
-|  **Total** |  **35** |
+|   🟢 Easy  |    60  |
+|  🟡 Medium |    81  |
+|   🔴 Hard  |    24   |
+|  **Total** |  **165** |
 
 > **Progress is continuously updated as new problems are solved.**
 
