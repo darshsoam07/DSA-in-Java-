@@ -469,6 +469,7 @@ B.Tech student focused on **Cloud Computing, DevOps, Java, and Software Engineer
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/darshsoam07/DSA-in-Java-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/darshsoam07/DSA-in-Java-/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/darshsoam07/DSA-in-Java-/tree/master/2076-process-restricted-friend-requests) |
 ## Depth-First Search
 |  |
